@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-rag"
+version = "1.0.0"
+description = "Zero-dependency local RAG: chunking, hashed embeddings, hybrid BM25+cosine retrieval, cited answers"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+mini-rag = "mini_rag.cli:main"
